@@ -54,3 +54,20 @@ During this practical exercise, I:
 - Created a Git command reference.
 - Practised git diff and git diff --staged.
 - Used meaningful commit messages.
+
+## 6. Inspecting Git History
+
+Git provides several commands to understand how a project has changed over time.
+
+- git log --oneline --graph displays a compact graphical history of commits.
+- git show <commit-id> displays the details of a particular commit.
+- git log -p README.md displays the changes made to README.md across its history.
+- git blame README.md identifies the last commit responsible for each line.
+
+These commands help developers understand when changes were made, what was modified, and who modified each line.
+
+## 7. What I Learned
+
+I learned that Git is not only used to save project versions. It also provides tools to inspect, understand, and trace changes.
+
+Reviewing changes before committing helps avoid mistakes, while meaningful commit messages make project history easier to understand.
