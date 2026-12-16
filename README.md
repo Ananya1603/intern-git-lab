@@ -28,3 +28,4 @@ Useful commands:
 - git diff --staged: View staged changes.
 - git commit: Save changes in the repository.
 - git log: View commit history.
+Edit from copy 2 - first remote practice.
