@@ -22,3 +22,4 @@
 ## Key Learning
 
 Branches help developers work on new features independently without disturbing the main branch. Once the work is complete, it can be reviewed and merged into the main branch.
+9. Completed Learn Git Branching Introduction Sequence levels 1-4.
